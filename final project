@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR Gold Jewellery</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">AR Gold Jewellery</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#form">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <img src="/Downloads/WhatsApp Image 2026-06-27 at 12.18.20 AM.jpeg" alt="AR Gold Jewellery" class="hero-card">
+
+    <section id="home" class="hero">
+
+    <div class="hero-text">
+        <h1>Welcome To AR Gold Jewellery</h1>
+
+        <p>Premium Gold Jewellery | Rings | Necklaces | Bangles | Earrings</p>
+
+        <a href="#collection" class="btn">Explore Collection</a>
+    </div>
+
+</section>
+
+    <h1>Welcome To AR Gold Jewellery</h1>
+
+    <p>Premium Gold Jewellery | Casting | Custom Design</p>
+
+    <a href="#collection" class="btn">Explore Collection</a>
+
+</section>
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+Abdul Rahseed Zargar provides premium quality gold jewellery,
+casting services and customized designs with trusted craftsmanship.
+</p>
+
+</section>
+
+<section id="collection">
+
+<h2>Our Collection</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://www.waseemjewellers.com/cdn/shop/files/0132_7478db41-cc62-4c6c-bfee-49e211e58c5e.jpg?v=1777381094&width=3601">
+<h3>Gold Rings</h3>
+<p>weight: 4.5 Gram </p>
+<p>price:  Rs. 85 ,000</p>
+</div>
+
+<div class="card">
+<img src="https://rszevar.com/cdn/shop/files/heritage-filigree-antique-bangles-2643841.png?v=1764941886&width=7002">
+<h3>Bangles</h3>
+<p>weight 22 Gram </p>
+<p>Rs . 420,000</p>
+</div>
+
+<div class="card">
+<img src=https://meerzah.pk/cdn/shop/files/en-1114_1.jpg?v=1758318956&width=600"3">
+<h3>Earrings</h3>
+<p> weight 6 Gram</p>
+<p>Rs .115,000</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1A55ij6zuaEVv6neq84wkrHsNHjcxF5U4dNUqgRelme_2B0t_Fwvw6MsG&s=104">
+<h3>Necklaces</h3>
+<p>weight 38 Gram</p>
+<p>Rs 725,000</p>
+</div>
+
+<div class="card">
+<img src="https://img.drz.lazcdn.com/static/pk/p/961b9097da86f565698f447d4271469f.jpg_720x720q80.jpg5"    
+h3>Chains</h3>
+<p>weight 12 Gram</p>
+<p>Rs 230,000/<p>
+</div>
+
+<div class="card">
+<img src="https://rawayat.com.pk/cdn/shop/files/Zircon_Pendant-313_Golden.jpg?v=17549939696">
+<h3>Pendants</h3>
+<p>weight 5Gram</p>
+<p>Rs 95,000</p>
+</div>
+
+<div class="card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.kcoc8GJEuN47RGfA5C7x9gHaKX?pid=Api&h=220&P=07">
+<h3>Bracelets</h3>
+<p>weight 15 Gram</p>
+<p>Rs 285,000</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlCDryTUOBntv3v_UCW9XobpSksf-SkOyOxeHs0jKb3UsBr4_GDQrWNMQD&s=108">
+<h3>Bridal Sets</h3>
+<p>weight 95 Gram</p>
+<p>Rs 1,850,000</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Gold Casting</h3>
+</div>
+
+<div class="card">
+<h3>Custom Design</h3>
+</div>
+
+<div class="card">
+<h3>Jewellery Repair</h3>
+</div>
+
+<div class="card">
+<h3>Polishing</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="form" class="contact-form">
+
+<h2>Order Form</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="text" placeholder="City" required>
+
+<input type="text" placeholder="Address" required>
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 0333-2423187</p>
+
+<p>📞 0322-2330548</p>
+
+<p>
+A.S Casting 1st Floor Room No.2,
+Murad Lohar Street,
+Off Haji Abdullah Street,
+Sarafa Bazar Karachi.
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 AR Gold Jewellery | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+.price{
+    text-align: center;
+    color: #FFD700;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.price span{
+    color: white;
+    font-size: 20px;
+}
+nav{
+background:black;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:gold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.hero-card{
+width:350px;
+max-width:90%;
+border-radius:15px;
+box-shadow:0 0 20px gold;
+}
+
+.hero h1{
+color:gold;
+margin-top:20px;
+}
+
+.hero p{
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:gold;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+section{
+padding:70px 20px;
+}
+
+h2{
+text-align:center;
+color:gold;
+margin-bottom:30px;
+}
+
+#about{
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#222;
+border:2px solid gold;
+border-radius:15px;
+overflow:hidden;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:gold;
+}
+
+.contact-form form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:2px solid gold;
+border-radius:10px;
+}
+
+button{
+padding:15px;
+background:gold;
+border:none;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+#contact{
+text-align:center;
+line-height:2;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+color:gold;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+    background:#fff8e7;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-image{
+    width:50%;
+    text-align:center;
+}
+
+.hero-image img{
+    width:400px;
+}
+
+.btn{
+    background:gold;
+    color:black;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card{
+    width: 300px;
+    background: #222;
+    border: 2px solid gold;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    margin: 15px;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3{
+    color: gold;
+    margin-top: 10px;
+}
+
+.card p{
+    color: white;
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+
+.card p{
+    color: gold;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert("Thank You! Your Order Has Been Submitted Successfully.");
+
+form.reset();
+
+});
